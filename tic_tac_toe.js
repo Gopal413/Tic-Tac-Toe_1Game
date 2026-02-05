@@ -136,7 +136,6 @@
                 character1()
                 box1.innerText = n;
                 t = !t;
-                console.log("result", box1.contains)
                 b1 ="x";
             }
             else {
@@ -146,8 +145,9 @@
                 b1 ="o";
             }
         }
+        
             checklist(b1,b2,b3,b4,b5,b6,b7,b8,b9);
-
+            box1.disabled =true;
             console.log("box1",b1)
         };
         box2.onclick = () => {
@@ -169,6 +169,7 @@
         }
             console.log("box2",b2)
              checklist(b1,b2,b3,b4,b5,b6,b7,b8,b9);
+             box2.disabled =true
         };
         box3.onclick = () => {
             let p = t;
@@ -189,6 +190,7 @@
         }
             console.log("box3",b3)
              checklist(b1,b2,b3,b4,b5,b6,b7,b8,b9);
+             box3.disabled =true
         };
         box4.onclick = () => {
             let p = t;
@@ -209,6 +211,7 @@
         }
             console.log("box4",b4)
              checklist(b1,b2,b3,b4,b5,b6,b7,b8,b9);
+             box4.disabled =true
         };
         box5.onclick = () => {
             let p = t;
@@ -229,6 +232,7 @@
         }
             console.log("box5",b5)
              checklist(b1,b2,b3,b4,b5,b6,b7,b8,b9);
+             box5.disabled =true
         };
         box6.onclick = () => {
             let p = t;
@@ -249,6 +253,7 @@
         }
             console.log("box6",b6)
              checklist(b1,b2,b3,b4,b5,b6,b7,b8,b9);
+             box6.disabled =true
         };
         box7.onclick = () => {
             let p = t;
@@ -269,6 +274,7 @@
         }
             console.log("box7",b7)
              checklist(b1,b2,b3,b4,b5,b6,b7,b8,b9);
+             box7.disabled =true
         };
         box8.onclick = () => {
             let p = t;
@@ -289,6 +295,7 @@
         }
             console.log("box8".b8)
              checklist(b1,b2,b3,b4,b5,b6,b7,b8,b9);
+             box8.disabled =true
         };
         box9.onclick = () => {
             let p = t;
@@ -309,8 +316,9 @@
         }
             console.log("box9",b9)
              checklist(b1,b2,b3,b4,b5,b6,b7,b8,b9);
+             box9.disabled =true
         };
-        // checklist(b1,b2,b3,b4,b5,b6,b7,b8,b9)
+        
     }
  list()
         function checklist(){
@@ -323,19 +331,22 @@
             box2.classList.add("line-horizontal");
             box3.classList.add("line-horizontal");
             
-            if(b1=="x" & b2=="x" && b3 =="x"){
+            if(b1=="x" && b2=="x" && b3 =="x"){
                 div.classList.add("line-fr")
                 c1.innerText =++m;
                 result.innerText = `Congratulations , Winner is ${n}`;
-                //alert(`Player ❌ is Winner `);
-                //clear()
+    alert(`Player ${n} is Winner `);
+                clear()
+                console.log(m)
+                c1.disabled=true
             }
-            else if(b1=="o"&& b2=="o"&& b3=="o"){
+            else if(b1=="o" && b2=="o" && b3=="o"){
                 div.classList.add("line-fr")
                 c2.innerText =++y;
                 result.innerText = `Congratulations , Winner is ${n} `;
-                //alert(`Player ⭕ is Winner `);
-                //clear()
+            alert(`Player ${n} is Winner `);
+                clear()
+               c2.disabled=true
             }
             console.log("b1 and b2 and b3")
         }
@@ -345,19 +356,21 @@
             box5.classList.add("line-horizontal");
             box6.classList.add("line-horizontal");
  
-            if(b4=="x" & b5=="x" && b6 =="x"){
+            if(b4=="x" && b5=="x" && b6 =="x"){
                 div.classList.add("line-sr")
                 c1.innerText =++m;
                 result.innerText = `Congratulations , Winner is ${n}`;
-                //alert(`Player ❌ is Winner`);
-                //clear()
+            alert(`Player ${n} is Winner`);
+                clear()
+                c1.disabled=true
             }
-            else if(b4=="o"&& b5=="o"&& b6=="o"){
+            else if(b4=="o" && b5=="o" && b6=="o"){
                 div.classList.add("line-sr")
                 c2.innerText =++y;
                 result.innerText = `Congratulations , Winner is ${n} `;
-               // alert(`Player ⭕ is Winner `);
-               // clear()
+               alert(`Player ${n} is Winner `);
+                clear()
+               c2.disabled=true
             }
             console.log("b4 and b5 and b6")
         }
@@ -367,19 +380,21 @@
             box8.classList.add("line-horizontal");
             box9.classList.add("line-horizontal");
             
-            if(b7=="x" & b8=="x" && b9 =="x"){
+            if(b7=="x" && b8=="x" && b9 =="x"){
                 div.classList.add("line-tr")
                 c1.innerText =++m;
                 result.innerText = `Congratulations , Winner is ${n}`;
-               // alert(`Player ❌ is Winner`);
-                //clear()
+               alert(`Player ${n} is Winner`);
+                clear()
+               c1.disabled=true
             }
-            else if(b7=="o"&& b8=="o"&& b9=="o"){
+            else if(b7=="o" && b8=="o" && b9=="o"){
                 div.classList.add("line-tr")
                 c2.innerText =++y;
                 result.innerText = `Congratulations , Winner is ${n}`;
-                //alert(`Player ⭕ is Winner `);
-                //clear()
+            alert(`Player ${n} is Winner `);
+                clear()
+               c2.disabled=true
             }
             console.log("b7 and b8 and b9")
         }
@@ -389,19 +404,21 @@
             box4.classList.add("line-vertical");
             box7.classList.add("line-vertical");
             
-            if(b1=="x" & b4=="x" && b7 =="x"){
+            if(b1=="x" && b4=="x" && b7 =="x"){
                 div.classList.add("line-fc")
                 c1.innerText =++m;
                 result.innerText = `Congratulations , Winner is ${n}`;
-                //alert(`Player ❌ is Winner `);
-                //clear()
+            alert(`Player ${n} is Winner `);
+                clear()
+               c1.disabled=true
             }
-            else if(b1=="o"&& b4=="o"&& b7=="o"){
+            else if(b1=="o" && b4=="o" && b7=="o"){
                 div.classList.add("line-fc")
                 c2.innerText =++y;
                 result.innerText = `Congratulations , Winner is ${n} `;
-                //alert(`Player ⭕ is Winner `);
-                //clear()
+            alert(`Player ${n} is Winner `);
+                clear()
+               c2.disabled=true
             }
             console.log("b1 and b4 and b7")
         }
@@ -410,19 +427,21 @@
             box2.classList.add("line-vertical");
             box5.classList.add("line-vertical");
             box8.classList.add("line-vertical");
-            if(b2=="x" & b5=="x" && b8 =="x"){
+            if(b2=="x" && b5=="x" && b8 =="x"){
                 div.classList.add("line-sc")
                 c1.innerText =++m;
                 result.innerText = `Congratulations , Winner is ${n}`;
-               // alert(`Player ❌ is Winner `);
-                //clear()
+               alert(`Player ${n} is Winner `);
+                clear()
+                c1.disabled=true
             }
-            else if(b2=="o"&& b5=="o"&& b8=="o"){
+            else if(b2=="o" && b5=="o" && b8=="o"){
                 div.classList.add("line-sc")
                 c2.innerText =++y;
                 result.innerText = `Congratulations , Winner is ${n} `;
-               // alert(`Player ⭕ is Winner `);
-                //clear()
+               alert(`Player ${n} is Winner `);
+                clear()
+               c2.disabled=true
             }
             console.log("b2 and b5 and b8")
         }
@@ -435,15 +454,17 @@
                 div.classList.add("line-tc")
                 c1.innerText =++m;
                 result.innerText = `Congratulations , Winner is ${n}`;
-               // alert(`Player ❌ is Winner `);
-               // clear()
+               alert(`Player ${n} is Winner `);
+                clear()
+               c1.disabled=true
             }
-            else if(b3=="o"&& b6=="o"&& b9=="o"){
+            else if(b3=="o" && b6=="o" && b9=="o"){
                 div.classList.add("line-tc")
                 c2.innerText =++y;
                 result.innerText = `Congratulations , Winner is ${n}`;
-                //alert(`Player ⭕ is Winner `);
-               // clear()
+            alert(`Player ${n} is Winner `);
+                clear()
+               c2.disabled=true
             }
             console.log("b3 and b6 and b9")
         }
@@ -452,19 +473,21 @@
             box1.classList.add("line");
             box5.classList.add("line");
             box9.classList.add("line");
-            if(b1=="x" & b5=="x" && b9 =="x"){
+            if(b1=="x" && b5=="x" && b9 =="x"){
                 div.classList.add("line-d1")
                 c1.innerText =++m;
                 result.innerText = `Congratulations , Winner is ${n}`;
-                //alert(`Player ❌ is Winner `);
-                //clear()
+            alert(`Player ${n} is Winner `);
+                clear()
+                c1.disabled=true
             }
-            else if(b1=="o"&& b5=="o"&& b9=="o"){
+            else if(b1=="o" && b5=="o" && b9=="o"){
                 div.classList.add("line-d1")
                 c2.innerText =++y;
                 result.innerText = `Congratulations , Winner is ${n} `;
-               // alert(`Player ⭕ is Winner `);
-               // clear()
+               alert(`Player ${n} is Winner `);
+                clear()
+                c2.disabled=true
             }
             console.log("b1 and b5 and b9")
         }
@@ -473,19 +496,21 @@
             box3.classList.add("line2");
             box5.classList.add("line2");
             box7.classList.add("line2");
-            if(b3=="x" & b5=="x" && b7 =="x"){
+            if(b3=="x" && b5=="x" && b7 =="x"){
                 div.classList.add("line-d2")
                 c1.innerText =++m;
                 result.innerText = `Congratulations , Winner is ${n}`;
-               // alert(`Player ❌ is Winner `);
-                //clear()
+               alert(`Player ${n} is Winner `);
+                clear()
+               c1.disabled=true
             }
-            else if(b3=="o"&& b5=="o"&& b7=="o"){
+            else if(b3=="o" && b5=="o" && b7=="o"){
                 div.classList.add("line-d2")
                 c2.innerText =++y;
                 result.innerText = `Congratulations , Winner is ${n} `;
-                //alert(`Player ⭕ is Winner `);
-                //clear()
+            alert(`Player ${n} is Winner `);
+                clear()
+                c2.disabled=true
             }
             console.log("b3 and b5 and b7")
         }
